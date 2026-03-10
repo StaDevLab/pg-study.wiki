@@ -21,6 +21,11 @@
 | 14주차 | Backtracking | 강민주 |
 | 15주차 | Union-Find | 조수빈 |
 
+## 기본 코테 개념
+
+| 시간복잡도 | 공간복잡도 | Big-O 표기법 | 입력 크기별 허용 알고리즘 |
+|:-:|:-:|:-:|:-:|
+| [Time Complexity](./시간복잡도) | [Space Complexity](./공간복잡도) | [Big-O Notation](./Big-O) | [Input Size & Algorithm Complexity](./입력크기기준알고리즘) |
 ## 주차별 개념 페이지
 
 ### 1 ~ 5주차
