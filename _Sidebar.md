@@ -1,7 +1,3 @@
-# 📚 PG Study Wiki
-
----
-
 ## 🏠 메인
 
 [Home](Home)
